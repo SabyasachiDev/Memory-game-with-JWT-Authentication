@@ -1,0 +1,131 @@
+:root {
+    color-scheme: light;
+    --bg: #eef2f6;
+    --panel: #ffffff;
+    --text: #172033;
+    --muted: #667085;
+    --accent: #166534;
+    --accent-dark: #14532d;
+    --danger: #b42318;
+    --border: #d0d5dd;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    background:
+        linear-gradient(135deg, rgba(22, 101, 52, 0.10), rgba(37, 99, 235, 0.08)),
+        var(--bg);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.auth-shell,
+.dashboard-shell {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.auth-panel,
+.dashboard-panel {
+    width: min(100%, 420px);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 18px 50px rgba(23, 32, 51, 0.10);
+    padding: 32px;
+}
+
+.dashboard-panel {
+    display: grid;
+    gap: 18px;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 32px;
+    line-height: 1.15;
+}
+
+.auth-form {
+    display: grid;
+    gap: 10px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+    font: inherit;
+}
+
+input:focus {
+    border-color: var(--accent);
+    outline: 3px solid rgba(22, 101, 52, 0.15);
+}
+
+button {
+    min-height: 44px;
+    margin-top: 8px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+button:hover {
+    background: var(--accent-dark);
+}
+
+.message {
+    min-height: 22px;
+    margin: 10px 0 0;
+    font-size: 14px;
+}
+
+.message.error {
+    color: var(--danger);
+}
+
+.message.success {
+    color: var(--accent);
+}
+
+.switch-link,
+.muted {
+    color: var(--muted);
+}
+
+.switch-link {
+    margin: 18px 0 0;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
